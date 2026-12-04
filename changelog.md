@@ -1442,3 +1442,4 @@ Fix responsive layout issue - Fri Dec  4 17:31:23 UTC 2026
 Update product card styling - Fri Dec  4 17:31:31 UTC 2026
 Improve navbar performance - Fri Dec  4 17:31:52 UTC 2026
 Add loading states - Fri Dec  4 17:32:19 UTC 2026
+Fix cart total calculation - Fri Dec  4 17:32:31 UTC 2026
