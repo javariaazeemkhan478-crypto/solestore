@@ -1543,3 +1543,4 @@ Update product card styling - Tue Dec 15 05:50:21 UTC 2026
 Improve navbar performance - Tue Dec 15 05:50:36 UTC 2026
 Add loading states - Tue Dec 15 05:50:59 UTC 2026
 Fix cart total calculation - Tue Dec 15 05:51:12 UTC 2026
+Update footer links - Tue Dec 15 05:51:18 UTC 2026
