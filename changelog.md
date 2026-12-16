@@ -1564,3 +1564,4 @@ Improve navbar performance - Wed Dec 16 19:12:56 UTC 2026
 Add loading states - Wed Dec 16 19:13:18 UTC 2026
 Fix cart total calculation - Wed Dec 16 19:13:28 UTC 2026
 Update footer links - Wed Dec 16 19:13:37 UTC 2026
+Improve mobile menu - Wed Dec 16 19:13:46 UTC 2026
