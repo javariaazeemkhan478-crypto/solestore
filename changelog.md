@@ -1576,3 +1576,4 @@ Fix cart total calculation - Thu Dec 17 15:29:21 UTC 2026
 Update footer links - Thu Dec 17 15:29:52 UTC 2026
 Improve mobile menu - Thu Dec 17 15:30:15 UTC 2026
 Fix search functionality - Thu Dec 17 15:30:31 UTC 2026
+Update color variables - Thu Dec 17 15:30:38 UTC 2026
